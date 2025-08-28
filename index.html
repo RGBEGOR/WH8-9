@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Французская буржуазная революция</title>
+    <link rel="shortcut icon" href="img/ico.png" type="images/png">
+    <style>
+        :root{
+          --bg: #0f1b2b;        /* фон страницы */
+          --card: #13243a;      /* фон карточек/контейнера */
+          --text: #eaf0f8;      /* основной текст */
+          --muted: #b7c3d6;     /* подписи/вторичный текст */
+          --gold: #d4af37;      /* акцент */
+          --shadow: 0 8px 22px rgba(0,0,0,.35);
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('./img/BG.png') no-repeat center/cover fixed; /* как в первом шаблоне */
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--bg);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212,175,55,.35); /* лёгкий золотой акцент */
+        }
+
+        .btn{
+            padding: 10px 14px;
+            background-color: transparent;
+            border-radius: 6px;
+            border: 1px solid var(--gold);
+            color: var(--text);
+            cursor: pointer;
+            transition: .2s ease;
+            margin-left: 30px;
+        }
+        .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+
+        .word{ color: var(--gold); text-decoration: none; }
+        .tube{ width: 100%; }
+
+        header img {
+            width: 65px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .videos{ width: 100%; border-radius: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            animation: slideIn 1s ease-in-out;
+        }
+
+        p{ font-size: 18px; color: var(--text); }
+
+        h2 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 25px;
+            position: relative;
+        }
+        /* тонкая золотая полоса под h2 — как в первом шаблоне */
+        h2::after{
+            content:"";
+            display:block;
+            height:3px;
+            width:84px;
+            margin-top:8px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            border-radius:999px;
+        }
+
+        ul { margin-left: 20px; font-size: 18px; color: var(--text); }
+        ul li { margin-bottom: 10px; }
+
+        .image-container { text-align: center; margin: 20px 0; }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,.35);
+        }
+        .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+        .image-container .caption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+        .fade-in { animation: fadeIn 2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: var(--bg);
+            color: #fff;
+            margin-top: 20px;
+            border-top: 1px solid rgba(212,175,55,.35);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+        <h1>1.9 Французская буржуазная революция</h1>
+        
+    </header>
+
+    <div class="container">
+
+<section>
+  <h2>Причины и начало революции</h2>
+  <p>К моменту восшествия Людовика XVI Франция находилась в кризисе: огромный внешний долг, дефицит бюджета, массовая безработица, рост цен на хлеб и вино, засуха. Королевский двор продолжал вести праздную жизнь, в то время как народ страдал от нищеты.</p>
+  <p>Несправедливость сословной системы, где духовенство и дворяне не платили налоги, вызывала гнев. Идеи Руссо, Монтескьё и Вольтера о равенстве прав становились всё более популярными.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K1.png" alt="Начало революции" title="Франция накануне революции">
+    <div class="caption">Финансовый кризис, бедность и идеи Просвещения толкнули страну к революции</div>
+  </div>
+</section>
+
+<section>
+  <h2>Созыв Генеральных штатов и взятие Бастилии</h2>
+  <p>5 мая 1789 года были созваны Генеральные штаты. Третье сословие сформировало Национальное собрание, позже — Учредительное. 14 июля 1789 года народ штурмом взял тюрьму Бастилию — это стало символом начала революции.</p>
+  <p>В столице была установлена новая власть. Абсолютизм пал, король был вынужден признать новое собрание.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K2.png" alt="Взятие Бастилии" title="14 июля — День взятия Бастилии">
+    <div class="caption">14 июля — начало народного восстания и падение монархии</div>
+  </div>
+</section>
+
+<section>
+  <h2>Установление конституционной монархии</h2>
+  <p>С падением абсолютизма власть перешла к буржуазии. В 1789 году была принята «Декларация прав человека и гражданина», а в 1791 — первая конституция, ограничившая власть короля и установившая конституционную монархию.</p>
+  <p>Основной девиз — «Свобода, Равенство, Братство». Однако народные восстания и недовольство продолжались.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K3.png" alt="Декларация прав" title="Права человека и гражданина">
+    <div class="caption">Буржуазные свободы и новые принципы управления</div>
+  </div>
+</section>
+
+<section>
+  <h2>Провозглашение республики</h2>
+  <p>После начала войны с Австрией и Пруссией, усилился революционный настрой. В 1792 году Людовик XVI был свергнут, а 22 сентября провозглашена Французская Республика. Король и его семья были арестованы.</p>
+  <p>Был созван Конвент — новое революционное собрание. Избирательное право получило всё мужское население.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K4.png" alt="Провозглашение республики" title="Республика вместо монархии">
+    <div class="caption">Франция — республика. Начало второго этапа революции</div>
+  </div>
+</section>
+
+<section>
+  <h2>Якобинская диктатура</h2>
+  <p>В 1793 году король Людовик XVI был казнён. Якобинцы во главе с Робеспьером установили жёсткий революционный режим. Начался период террора: казни, расправы, преследования противников.</p>
+  <p>В 1794 году Робеспьер был свергнут и казнён. Якобинская диктатура завершилась.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K5.png" alt="Робеспьер" title="Период террора">
+    <div class="caption">Казнь короля и диктатура якобинцев — крайности революции</div>
+  </div>
+</section>
+
+<section>
+  <h2>Конституция 1795 года и Директория</h2>
+  <p>В 1795 году была принята новая конституция: республика сохранялась, но вводилось ограниченное избирательное право. Исполнительную власть передали пятерым директорам.</p>
+  <p>Генерал Наполеон Бонапарт подавил монархические мятежи и стал национальным героем. Он был назначен командующим армией.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K6.png" alt="Директория" title="Новая форма правления — Директория">
+    <div class="caption">Конституция и приход к власти буржуазии</div>
+  </div>
+</section>
+
+<section>
+  <h2>Завершение революции и приход Наполеона</h2>
+  <p>В 1799 году Наполеон совершил государственный переворот и установил Консулат. Он стал одним из трёх консулов Французской Республики.</p>
+  <p>Революция закончилась: отменён абсолютизм, укреплена буржуазная собственность, создана республика. Началась новая эпоха — эпоха Наполеона.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K7.png" alt="Наполеон Бонапарт" title="Конец революции и начало империи">
+    <div class="caption">Конец революции. Наполеон у власти. Франция вступает в новую эру</div>
+  </div>
+</section>
+
+</div>
+
+    <footer>
+        &copy; 2025–2026 Блочный проект GPT/Leader — Французская буржуазная революция
+    </footer>
+</body>
+</html>
+
